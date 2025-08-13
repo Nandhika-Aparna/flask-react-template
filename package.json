@@ -1,0 +1,19 @@
+{
+  "name": "flask-react-template",
+  "version": "1.0.0",
+  "description": "This project is a web app built with Python backend and ReactJS frontend to be used as a starter template.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nandhika-Aparna/flask-react-template.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Nandhika-Aparna/flask-react-template/issues"
+  },
+  "homepage": "https://github.com/Nandhika-Aparna/flask-react-template#readme"
+}

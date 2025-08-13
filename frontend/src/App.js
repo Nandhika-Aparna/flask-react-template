@@ -1,28 +1,25 @@
-import React, { Component } from 'react';
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import Task from './Task';
+import './App.css'; 
 
-class App extends Component {
-  render() {
+const App = () => {
+    // You would typically fetch this task data from your API
+    const exampleTask = {
+        id: 1,
+        title: 'Launch a New Blog Post',
+        description: 'Draft, edit, and publish the final article on the latest web design trends.',
+    };
+
     return (
-      <div className="App">
-        <header className="App-header">
-          <img src={logo} className="App-logo" alt="logo" />
-          <p>
-            Edit <code>src/App.js</code> and save to reload.
-          </p>
-          <a
-            className="App-link"
-            href="https://github.com/caseyr003/flask-react-template"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            View on Github
-          </a>
-        </header>
-      </div>
+        <div className="App">
+            <header className="App-header">
+                <h1>Task Management App</h1>
+            </header>
+            <main>
+                <Task task={exampleTask} />
+            </main>
+        </div>
     );
-  }
-}
+};
 
 export default App;
